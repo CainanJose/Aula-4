@@ -25,6 +25,16 @@
             border-radius: 8px;
             margin-top: 20px;
         }
+
+        /* Estilo das imagens da galeria e links com imagens */
+        .galeria img,
+        .link-imagem img {
+            width: 300px;   /* Largura fixa */
+            height: 200px;  /* Altura fixa */
+            object-fit: cover; /* Mantém proporção e corta excesso se necessário */
+            margin: 5px;
+            border-radius: 5px;
+        }
     </style>
 </head>
 <body>
@@ -44,9 +54,11 @@
         <h2>Galeria de Receitas</h2>
 
         <!-- Imagens das receitas -->
-        <img src="imagens/bolo.jpg" alt="Bolo de chocolate" width="300" height="200">
-        <img src="imagens/pizza.png" alt="Pizza caseira" width="250">
-        <img src="imagens/salada.webp" alt="Salada fresca">
+        <div class="galeria">
+            <img src="imagens/bolo.jpg" alt="Bolo de chocolate">
+            <img src="imagens/pizza.png" alt="Pizza caseira">
+            <img src="imagens/salada.webp" alt="Salada fresca">
+        </div>
 
         <h2>Vídeo de Receita</h2>
         <!-- Vídeo com controles e poster -->
@@ -84,9 +96,9 @@
         <p><a href="https://www.google.com">Ir para o Google</a></p>
 
         <!-- Link com imagem clicável -->
-        <p>
+        <p class="link-imagem">
             <a href="https://alegrafoods.com.br/wp-content/uploads/2020/07/9-img-blog.png">
-                <img src="imagens/pizza.png" alt="Google com pizza" width="120">
+                <img src="imagens/pizza.png" alt="Google com pizza">
             </a>
         </p>
 
