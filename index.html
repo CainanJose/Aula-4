@@ -4,6 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Minha Página de Receitas</title>
+    <style>
+        /* Parágrafos com fundo amarelo claro */
+        .destaque {
+            background-color: #fff59d;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        /* Parágrafo introdutório em negrito */
+        #introducao {
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        /* Estilo para a div contêiner */
+        .container {
+            background-color: #e0f7fa; /* azul claro */
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+    </style>
 </head>
 <body>
 
@@ -14,15 +36,20 @@
 
     <!-- Conteúdo principal -->
     <main>
+        <!-- Parágrafo introdutório -->
+        <p id="introducao">
+            Bem-vindo à minha página de receitas! Aqui você encontrará ideias deliciosas para preparar em casa.
+        </p>
+
         <h2>Galeria de Receitas</h2>
 
-        <!-- Imagens -->
+        <!-- Imagens das receitas -->
         <img src="imagens/bolo.jpg" alt="Bolo de chocolate" width="300" height="200">
         <img src="imagens/pizza.png" alt="Pizza caseira" width="250">
         <img src="imagens/salada.webp" alt="Salada fresca">
 
         <h2>Vídeo de Receita</h2>
-        <!-- Vídeo local com poster -->
+        <!-- Vídeo com controles e poster -->
         <video src="videos/Vídeo_de_Bolo_Para_Venda.mp4" controls width="400" poster="imagens/bolo.jpg"></video>
 
         <h2>Trilha Sonora</h2>
@@ -34,7 +61,7 @@
         </audio>
 
         <h2>Formulário de Contato</h2>
-        <!-- Formulário -->
+        <!-- Formulário para envio de mensagem -->
         <form action="#" method="post">
             <label for="nome">Nome:</label><br>
             <input type="text" id="nome" name="nome" required><br><br>
@@ -47,6 +74,81 @@
 
             <input type="submit" value="Enviar">
         </form>
+
+        <h2>Links</h2>
+        <!-- Link de texto simples -->
+        <p><a href="https://www.google.com">Ir para o Google</a></p>
+
+        <!-- Link com imagem clicável -->
+        <p>
+            <a href="https://alegrafoods.com.br/wp-content/uploads/2020/07/9-img-blog.png">
+                <img src="imagens/pizza.png" alt="Google com pizza" width="120">
+            </a>
+        </p>
+
+        <!-- Link que abre em nova aba -->
+        <p><a href="https://www.google.com" target="_blank">Abrir Google em nova aba</a></p>
+
+        <h2>Passos da Receita</h2>
+        <!-- Lista ordenada -->
+        <ol>
+            <li>Passo 1: Preparar os ingredientes</li>
+            <li>Passo 2: Misturar os ingredientes</li>
+            <li>Passo 3: Assar ou cozinhar conforme necessário</li>
+        </ol>
+
+        <h2>Itens Necessários</h2>
+        <!-- Lista não ordenada -->
+        <ul>
+            <li>Item A: Tigela</li>
+            <li>Item B: Colher de pau</li>
+            <li>Item C: Forma de assar</li>
+        </ul>
+
+        <h2>Tabela de Ingredientes</h2>
+        <!-- Tabela com cabeçalho e corpo -->
+        <table border="1" cellpadding="5" cellspacing="0">
+            <thead>
+                <tr>
+                    <th>Ingrediente</th>
+                    <th>Quantidade</th>
+                    <th>Unidade</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Farinha de trigo</td>
+                    <td>200</td>
+                    <td>g</td>
+                </tr>
+                <tr>
+                    <td>Açúcar</td>
+                    <td>100</td>
+                    <td>g</td>
+                </tr>
+                <tr>
+                    <td>Ovos</td>
+                    <td>3</td>
+                    <td>unidades</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Parágrafos com destaque em amarelo -->
+        <p class="destaque">
+            Dica: Sempre use ingredientes frescos para garantir o melhor sabor!
+        </p>
+        <p class="destaque">
+            Observação: Leia toda a receita antes de começar a preparar.
+        </p>
+
+        <!-- Div contêiner com subtítulo e parágrafos -->
+        <div class="container">
+            <h3>Sobre a Receita</h3>
+            <p>Esta receita é perfeita para iniciantes que desejam preparar um bolo delicioso sem complicações.</p>
+            <p>Certifique-se de seguir cada passo com atenção para obter o melhor resultado.</p>
+        </div>
+
     </main>
 
     <!-- Rodapé -->
